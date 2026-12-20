@@ -133,7 +133,7 @@ logic is testable headless in Node, with no browser and no TV required.
 
 ## License
 
-Apache-2.0 | © 2026 [Cocode](https://cocode.dk) | Created by
+MITNC-1.0 | © 2026 [Cocode](https://cocode.dk) | Created by
 [Babak Bandpey](https://linkedin.com/in/babakbandpey)
 
 Bundled fonts carry their own licenses. See
